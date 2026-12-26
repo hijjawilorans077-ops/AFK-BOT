@@ -1,8 +1,8 @@
 const mineflayer = require('mineflayer');
 
 const config = {
-  host: 'nightcraft7.aternos.me',
-  port: 40191,
+  host: '3zbaCraft3.aternos.me',
+  port: 46068,
   username: 'AFK_BOT',
   version: '1.21.1',
   auth: 'offline',
