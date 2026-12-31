@@ -4,7 +4,7 @@ const config = {
   host: '3zbaCraft3.aternos.me',
   port: 46068,
   username: 'AFK_BOT',
-  version: '1.21.1',
+  version: '1.21.11',
   auth: 'offline',
   viewDistance: 'tiny',
   chat: 'enabled'
